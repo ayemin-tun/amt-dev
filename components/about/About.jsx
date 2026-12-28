@@ -23,7 +23,7 @@ const About = () => {
     >
       <div className="w-full md:flex ">
         <div className="md:w-1/5 w-full h-auto flex justify-center items-start border-r-2 border-gray-400">
-          <PageHeader>About Us</PageHeader>
+          <PageHeader>About Me</PageHeader>
         </div>
         <div className="md:w-4/5 w-full h-auto p-5">
           <div className="w-full flex md:justify-start justify-center">
