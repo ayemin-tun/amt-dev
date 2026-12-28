@@ -1,4 +1,4 @@
-import profile from "@/public/profile.png";
+import profile from "@/public/CV.jpg";
 import Image from "next/image";
 import PageHeader from "../PageHeader";
 const calculateAge = (birthDate) => {
